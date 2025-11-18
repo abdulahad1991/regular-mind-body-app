@@ -1,3 +1,44 @@
+# Dependencies
+node_modules/
+.pub-cache/
+.pub/
+
+# Flutter
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/android/.gradle/
+mobile/android/app/build/
+mobile/android/local.properties
+
+# Admin (React Native/Expo)
+admin/node_modules/
+admin/.expo/
+admin/dist/
+admin/web-build/
+
+# Backend
+backend/node_modules/
+backend/dist/
+backend/.env
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
 # Logs
 logs
 *.log
@@ -7,16 +48,26 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Testing
+coverage/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
 *.local
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
+# Build outputs
+dist
+dist-ssr
+*.apk
+*.aab
+*.ipa
+*.app
+
+# Editor files
 *.suo
 *.ntvs*
 *.njsproj
